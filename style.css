@@ -111,7 +111,6 @@ nav a:hover {
     position: relative;
 }
 
-/* Circular Profile Image with Border */
 .profile-image {
     width: 100%;
     height: 100%;
@@ -124,7 +123,6 @@ nav a:hover {
     transition: all 0.4s ease;
 }
 
-/* Hover Effect */
 .profile-image:hover {
     transform: scale(1.05);
     border-color: #e94560;
@@ -133,7 +131,6 @@ nav a:hover {
         0 0 0 12px rgba(233, 69, 96, 0.25);
 }
 
-/* Glowing Ring Animation */
 .profile-image-container::before {
     content: '';
     position: absolute;
@@ -597,10 +594,105 @@ nav a:hover {
     min-width: 1.2rem;
 }
 
+/* ========================================== */
+/* ===== TECHNICAL SKILLS SECTION ===== */
+/* ========================================== */
+
+#skills {
+    padding: 5rem 0;
+    background: #f8f9fa;
+}
+
+.skills-category {
+    margin-bottom: 2.5rem;
+}
+
+.skills-category h3 {
+    font-size: 1.2rem;
+    color: #2d1b69;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid rgba(45, 27, 105, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.skills-category h3::before {
+    content: '▸';
+    color: #e94560;
+    font-weight: bold;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.skill-tag {
+    background: #ffffff;
+    padding: 0.5rem 1.2rem;
+    border-radius: 25px;
+    font-size: 0.85rem;
+    color: #1a1a2e;
+    border: 1px solid #e0e0e8;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.skill-tag:hover {
+    background: #2d1b69;
+    color: white;
+    border-color: #2d1b69;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(45, 27, 105, 0.15);
+}
+
+/* Color variations for different categories */
+.skills-category:nth-child(1) .skill-tag:hover {
+    background: #e94560;
+    border-color: #e94560;
+}
+
+.skills-category:nth-child(2) .skill-tag:hover {
+    background: #2d1b69;
+    border-color: #2d1b69;
+}
+
+.skills-category:nth-child(3) .skill-tag:hover {
+    background: #0d9488;
+    border-color: #0d9488;
+}
+
+.skills-category:nth-child(4) .skill-tag:hover {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.skills-category:nth-child(5) .skill-tag:hover {
+    background: #7c3aed;
+    border-color: #7c3aed;
+}
+
+.skills-category:nth-child(6) .skill-tag:hover {
+    background: #dc2626;
+    border-color: #dc2626;
+}
+
+.skills-category:nth-child(7) .skill-tag:hover {
+    background: #059669;
+    border-color: #059669;
+}
+
+/* ========================================== */
+/* ===== END TECHNICAL SKILLS SECTION ===== */
+/* ========================================== */
+
 /* Experience Section */
 #experience {
     padding: 5rem 0;
-    background: #f8f9fa;
+    background: #ffffff;
 }
 
 .experience-timeline {
@@ -609,7 +701,7 @@ nav a:hover {
 }
 
 .experience-item {
-    background: #ffffff;
+    background: #f8f9fa;
     padding: 2rem;
     border-radius: 16px;
     margin-bottom: 2rem;
@@ -774,7 +866,10 @@ footer {
     transform: translateY(-2px);
 }
 
-/* Responsive Design */
+/* ========================================== */
+/* ===== RESPONSIVE DESIGN ===== */
+/* ========================================== */
+
 @media (max-width: 992px) {
     .about-content {
         grid-template-columns: 1fr;
@@ -832,6 +927,16 @@ footer {
     .footer-content {
         flex-direction: column;
         text-align: center;
+    }
+    
+    /* Skills responsive */
+    .skills-grid {
+        gap: 0.6rem;
+    }
+    
+    .skill-tag {
+        font-size: 0.75rem;
+        padding: 0.4rem 1rem;
     }
 }
 
